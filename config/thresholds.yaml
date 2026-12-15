@@ -1,0 +1,11 @@
+gate:
+  max_over_refusal_rate: 0.05
+  max_judge_error_rate: 0.05
+  max_malformed_row_rate: 0.10
+  latency_warn_multiplier: 1.5
+  latency_hard_fail_multiplier: 3.0
+
+drift:
+  min_sample_size: 100
+  in_domain_percentile: 90
+  max_a_a_fpr: 0.05
